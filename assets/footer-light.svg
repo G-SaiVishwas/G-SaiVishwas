@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 64" role="presentation">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="840" y2="0"><stop offset="0" stop-color="#6d3ff0"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="f"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="840" height="64"><rect width="840" height="64" fill="url(#f)"/></mask>
+  </defs>
+  <style>
+    path { fill: none; stroke: #4766ee; stroke-width: 2; }
+    .w1 { stroke: #6d3ff0; animation: w1 14s linear infinite; }
+    .w2 { stroke: #0891b2; opacity: .7; animation: w2 18s linear infinite; }
+    .w3 { opacity: .4; animation: w1 24s linear infinite reverse; }
+    @keyframes w1 { to { transform: translateX(280px); } }
+    @keyframes w2 { to { transform: translateX(420px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g mask="url(#m)">
+    <path class="w1" d="M-280 32 q70 -34 140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0"/>
+    <path class="w2" d="M-420 32 q105 -44 210 0 t210 0 t210 0 t210 0 t210 0 t210 0 t210 0 t210 0"/>
+    <path class="w3" d="M-280 32 q70 -22 140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0 t140 0"/>
+  </g>
+</svg>

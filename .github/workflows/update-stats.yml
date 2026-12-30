@@ -1,0 +1,46 @@
+name: Update profile stats
+
+on:
+  schedule:
+    # Off the hour, because GitHub delays jobs scheduled at busy times.
+    - cron: "23 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    # The bot only commits README.md and assets, so its commits never match these paths.
+    paths:
+      - scripts/update_stats.py
+      - .github/workflows/update-stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the script
+        run: python3 scripts/update_stats.py --selftest
+
+      - name: Generate stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_stats.py
+
+      - name: Commit changes
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile stats"
+          git push

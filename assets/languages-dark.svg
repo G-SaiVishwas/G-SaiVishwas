@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 282" role="img" aria-label="Top languages. Python 62.0%, JavaScript 14.5%, TypeScript 13.2%, Java 6.0%, HTML 1.6%, CSS 0.9%, Other 1.8%">
+  <defs><linearGradient id="g"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+  <style>
+    text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; fill: #eef1fb; }
+    .muted { fill: #a3acc8; }
+    .sheen { animation: sheen 7s ease-in-out infinite; }
+    @keyframes sheen { 0%, 40% { transform: translateX(0); } 90%, 100% { transform: translateX(480px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x=".75" y=".75" width="398.5" height="280.5" rx="16" fill="#121726" stroke="#2a2f4a" stroke-width="1.5"/>
+  <defs><clipPath id="bar"><rect x="24" y="60" width="352" height="12" rx="6"/></clipPath><linearGradient id="s"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+  <text x="24" y="38" font-size="17" font-weight="700">Top languages</text>
+  <g clip-path="url(#bar)">
+    <rect x="24.00" y="60" width="218.10" height="12" fill="#a78bfa"/>
+    <rect x="242.10" y="60" width="51.04" height="12" fill="#6d8bff"/>
+    <rect x="293.15" y="60" width="46.29" height="12" fill="#38bdf8"/>
+    <rect x="339.43" y="60" width="21.23" height="12" fill="#2dd4bf"/>
+    <rect x="360.66" y="60" width="5.81" height="12" fill="#f29bcb"/>
+    <rect x="366.47" y="60" width="3.15" height="12" fill="#f7b86c"/>
+    <rect x="369.62" y="60" width="6.38" height="12" fill="#5b6484"/>
+    <rect class="sheen" x="-80" y="60" width="80" height="12" fill="url(#s)"/>
+  </g>
+  <circle cx="30" cy="95.5" r="5" fill="#a78bfa"/>
+  <text x="44" y="100" font-size="14" font-weight="500">Python</text>
+  <text class="muted" x="376" y="100" font-size="13.5" text-anchor="end">62.0%</text>
+  <circle cx="30" cy="117.5" r="5" fill="#6d8bff"/>
+  <text x="44" y="122" font-size="14" font-weight="500">JavaScript</text>
+  <text class="muted" x="376" y="122" font-size="13.5" text-anchor="end">14.5%</text>
+  <circle cx="30" cy="139.5" r="5" fill="#38bdf8"/>
+  <text x="44" y="144" font-size="14" font-weight="500">TypeScript</text>
+  <text class="muted" x="376" y="144" font-size="13.5" text-anchor="end">13.2%</text>
+  <circle cx="30" cy="161.5" r="5" fill="#2dd4bf"/>
+  <text x="44" y="166" font-size="14" font-weight="500">Java</text>
+  <text class="muted" x="376" y="166" font-size="13.5" text-anchor="end">6.0%</text>
+  <circle cx="30" cy="183.5" r="5" fill="#f29bcb"/>
+  <text x="44" y="188" font-size="14" font-weight="500">HTML</text>
+  <text class="muted" x="376" y="188" font-size="13.5" text-anchor="end">1.6%</text>
+  <circle cx="30" cy="205.5" r="5" fill="#f7b86c"/>
+  <text x="44" y="210" font-size="14" font-weight="500">CSS</text>
+  <text class="muted" x="376" y="210" font-size="13.5" text-anchor="end">0.9%</text>
+  <circle cx="30" cy="227.5" r="5" fill="#5b6484"/>
+  <text x="44" y="232" font-size="14" font-weight="500">Other</text>
+  <text class="muted" x="376" y="232" font-size="13.5" text-anchor="end">1.8%</text>
+  <text class="muted" x="24" y="264" font-size="11.5">By bytes of code in my public repos, forks excluded</text>
+</svg>
